@@ -16,7 +16,7 @@ API backend desarrollada con **Node.js**, **Express** y **MongoDB**, con autenti
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/tu-usuario/gestion-cursos-api.git
+git clone https://github.com/andrecv89/gestion-cursos-api.git
 cd gestion-cursos-api
 
 # 2. Instalar dependencias
